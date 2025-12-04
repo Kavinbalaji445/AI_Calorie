@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Calorie Counter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-icon">🍎</div>
+            <h1>AI Calorie Counter</h1>
+            <p class="subtitle">Get instant nutritional information for any food</p>
+        </header>
+
+        <main>
+            <form id="foodForm">
+                <div class="input-group">
+                    <label for="foodDescription">Describe your food:</label>
+                    <input 
+                        type="text" 
+                        id="foodDescription" 
+                        name="foodDescription" 
+                        placeholder="e.g., 1 large apple, chicken breast 200g, 2 slices of pizza"
+                        required
+                        autocomplete="off"
+                    >
+                </div>
+                <button type="submit" id="submitBtn">
+                    <span class="btn-text">Analyze</span>
+                    <span class="btn-loader" style="display: none;">Analyzing...</span>
+                </button>
+            </form>
+
+            <div id="results" class="results hidden">
+                <div class="food-image-container">
+                    <img id="foodImage" src="" alt="Food image" class="food-image hidden">
+                    <div class="image-placeholder">
+                        <span class="placeholder-icon">🍽️</span>
+                    </div>
+                </div>
+                <h2>Nutritional Information</h2>
+                <div class="result-card">
+                    <div class="result-item food-name-row">
+                        <span class="label">Food:</span>
+                        <span class="value food-name" id="foodName">-</span>
+                    </div>
+                    <div class="result-item" id="servingContainer" style="display: none;">
+                        <span class="label">Serving:</span>
+                        <span class="value" id="serving">-</span>
+                    </div>
+                    <div class="result-item calories-row">
+                        <span class="label">Calories:</span>
+                        <span class="value calories-value" id="calories">-</span>
+                    </div>
+                    
+                    <div class="macros-section">
+                        <h3 class="macros-title">Macronutrients</h3>
+                        <div class="macros-grid">
+                            <div class="macro-item">
+                                <span class="macro-label">Protein</span>
+                                <span class="macro-value" id="protein">-</span>
+                                <span class="macro-unit">g</span>
+                            </div>
+                            <div class="macro-item">
+                                <span class="macro-label">Carbs</span>
+                                <span class="macro-value" id="carbs">-</span>
+                                <span class="macro-unit">g</span>
+                            </div>
+                            <div class="macro-item">
+                                <span class="macro-label">Fat</span>
+                                <span class="macro-value" id="fat">-</span>
+                                <span class="macro-unit">g</span>
+                            </div>
+                            <div class="macro-item">
+                                <span class="macro-label">Fiber</span>
+                                <span class="macro-value" id="fiber">-</span>
+                                <span class="macro-unit">g</span>
+                            </div>
+                            <div class="macro-item" id="sugarContainer" style="display: none;">
+                                <span class="macro-label">Sugar</span>
+                                <span class="macro-value" id="sugar">-</span>
+                                <span class="macro-unit">g</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="error" class="error hidden"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
