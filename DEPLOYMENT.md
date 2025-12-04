@@ -25,7 +25,7 @@
      - **Start Command**: `npm start`
    - Add Environment Variable:
      - **Key**: `GEMINI_API_KEY`
-     - **Value**: Your Gemini API key (AIzaSyBafQ2PYSFqoqpRVk9IXfarTzsfD7BK1Go)
+     - **Value**: Your Gemini API key 
    - Click "Create Web Service"
    - Wait 2-3 minutes for deployment
    - Your app will be live at: `https://your-app-name.onrender.com`
@@ -111,4 +111,5 @@ Share this URL with your brother - he can access it from anywhere!
 - **API Key Security**: Never commit your `.env` file to GitHub
 - **Free Tier Limits**: Render free tier spins down after 15 minutes of inactivity (takes ~30 seconds to wake up)
 - **Cost**: All options above are FREE for basic usage
+
 
